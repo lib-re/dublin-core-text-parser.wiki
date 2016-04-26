@@ -20,7 +20,7 @@ and capitalization of each line.
 
 #### Parsing Triggers Key ####
 | Match | Name | Description | Effect |
-|:--------|:---------|:-------------------------------|:--------------------|
+|:-----------|:---------|:-------------------------------|:--------------------|
 | // | Comment/Note | Note by worker about item's accuracy | (optionally) add note to `dc.description` | 
 | -  | Element Mode | Change element type | switch which element is being added (contributor to article) |
 | [A-Z\s]+ | All Caps | Refine qualifier | switch qualifiers within elements (author to illustrator) | 
