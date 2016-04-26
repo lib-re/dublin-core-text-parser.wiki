@@ -24,3 +24,23 @@ and capitalization of each line.
 | // | Comment/Note | Note by worker about item's accuracy | (optionally) add note to `dc.description` | 
 | -  | Element Mode | Change element type by what is found in inner text | switch which element is being added (contributor to article) |
 | [A-Z\s]+ | All Caps | Refine qualifier by the ALL CAPS text | switch qualifiers within elements (author to illustrator) | 
+
+
+## Config ##
+
+| Option | DublinCore Metadata field | 
+|:------------------|:-----------------------|
+| DATE_ISSUED | `dc.date.issued` |
+| DESCRIPTION | `dc.description` | 
+| FILENAME | [internal filename for upload] |
+| FORMAT | `dc.format` | 
+| IDENTIFIER | `dc.identifier` |
+| LANGUAGE | `dc.language.iso`| 
+| LICENSE | [internal (?)] | 
+| NOTE | `dc.description.note` | 
+| PUBLISHER | `dc.publisher` | 
+| SERIES | `dc.description.tableofcontents` |
+| SUBJECT | `dc.subject` |
+| TITLE | `dc.title` | 
+| TITLE_ALT | `dc.title.alternative` | 
+| TYPE | `dc.type` |
