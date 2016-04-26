@@ -22,5 +22,5 @@ and capitalization of each line.
 | Match | Name | Description | Effect |
 |:-----------|:---------|:-------------------------------|:--------------------|
 | // | Comment/Note | Note by worker about item's accuracy | (optionally) add note to `dc.description` | 
-| -  | Element Mode | Change element type | switch which element is being added (contributor to article) |
-| [A-Z\s]+ | All Caps | Refine qualifier | switch qualifiers within elements (author to illustrator) | 
+| -  | Element Mode | Change element type by what is found in inner text | switch which element is being added (contributor to article) |
+| [A-Z\s]+ | All Caps | Refine qualifier by the ALL CAPS text | switch qualifiers within elements (author to illustrator) | 
