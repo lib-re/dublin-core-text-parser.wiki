@@ -4,7 +4,7 @@
  * Manual Entry
  * Template Usage
 * [Usage Instructions]()
- * [Creating Text Files]()
+ * [Creating Text Files](Creating-a-Text-File)
  * Shared File
  * Configuration
  * Running the Script
