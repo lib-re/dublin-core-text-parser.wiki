@@ -76,6 +76,7 @@ The content of both of the above files is dependent upon `options.txt` which
   you edit the code itself to enable the system to process this input.
 
 Option.txt Metadata Matching
+
 | Option | DublinCore Metadata field | 
 |:------------------|:-----------------------|
 | DATE_ISSUED | `dc.date.issued` |
