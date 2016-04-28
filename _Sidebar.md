@@ -8,7 +8,7 @@
  * Shared File
  * [Configuration](Configuration)
  * Running the Script
-* Benefits and Drawbacks
+* [Benefits and Drawbacks](Benefits-and-Drawbacks)
 * How it Works 
  * [Parsing Scheme](Parsing)
 * Links 
