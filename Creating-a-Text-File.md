@@ -28,8 +28,8 @@
     * Enter the full title name for each title, one title per line.
 
 4. Quality check
- 1. Check for any unexpected characters introduced by the the OCR
- 2. Check for common typos or naming errors
+ 1. Check for any unexpected characters introduced by the the OCR [c]
+ 2. Check for common typos or naming errors [d]
  3. Check header and body against standard.
 
 ------
@@ -49,4 +49,18 @@ Christiane Amanpour
 Article 1 Name
 This is the Second Article
 The Third Article is One Which has a Very Long Title: And a Subtitle to Boot
+```
+
+[c] 
+```
+-CONTRIBUTORS-
+P3RF0RME~R
+Malt Wahtborg
+```
+
+[d]
+```
+-CONTRIBUTORS-
+PERFORMER
+Matt Wallbergg
 ```
