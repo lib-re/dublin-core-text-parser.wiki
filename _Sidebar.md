@@ -10,5 +10,5 @@
  * Running the Script
 * Benefits and Drawbacks
 * Appendix
- * Text File Structure
+ * [Text File Structure](Text-File-Structure)
 * Links 
