@@ -28,12 +28,13 @@
     * Enter the full title name for each title, one title per line.
 
 4. Quality check
- 1. Check for any unexpected characters introduced by the the OCR [c]
- 2. Check for common typos or naming errors [d]
+ 1. Check for any unexpected characters introduced by the the OCR [c,d]
+ 2. Check for common typos or naming errors [e]
  3. Check header and body against standard.
 
 ------
 [a]
+Well-formed Contributors segment
 ``` 
 -CONTRIBUTORS-
 NEWS EDITOR
@@ -44,6 +45,7 @@ Christiane Amanpour
 ```
 
 [b]
+Well-formed Articles segment
 ```
 -ARTICLES-
 Article 1 Name
@@ -52,15 +54,31 @@ The Third Article is One Which has a Very Long Title: And a Subtitle to Boot
 ```
 
 [c] 
+Unexpected Characters (OCR Errors)
 ```
 -CONTRIBUTORS-
 P3RF0RME~R
-Malt Wahtborg
+Marlc Wahtborg
 ```
 
 [d]
+Common OCR Errors 
+
+| | |  
+|:--------|:---------|
+|rn,m | m,rn | 
+|lc | k |
+| c,e,o | c,e,o |
+| l,1,I | l,1,I |
+| B,R | B, R | 
+| O | 0 | 
+| ... | ... |
+
+
+[e]
+Spelling Mistakes/Typos
 ```
 -CONTRIBUTORS-
 PERFORMER
-Matt Wallbergg
+Marc Wallbergg
 ```
