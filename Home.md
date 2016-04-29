@@ -21,10 +21,17 @@ This program was created as part of my work digitizing a collection of school ma
 
 The general instructions for running the program are located in the readme within the project 
   code. A more advanced explanation of each of the main steps can be found in the links below.
-1. [Creating the Text Files](Creating-a-Text-File)
+
+1. [Creating the Text Files](Creating-a-Text-File) 
+
 2. [Editing the Config File](Configuration#configtxt)
+
 3. [Creating the Shared File](Configuration#sharedcsv)
+
 4. [Running the Script](Command-Tags)
+
+As I said before, please let me know if you have difficulty running the program, find any
+  errors, or have any ideas for suggestions. 
 
 #### Benefits and Drawbacks ####
 
