@@ -5,10 +5,10 @@
  * [Template Usage](Previous-Methods#using-a-template)
 * [Usage Instructions]()
  * [Creating Text Files](Creating-a-Text-File)
- * Shared File
  * [Configuration](Configuration)
  * [Running the Script](Command-Tags)
-* [Benefits and Drawbacks](Benefits-and-Drawbacks)
+* [Benefits](Benefits-and-Drawbacks#benefits)
+* [Drawbacks](Benefits-and-Drawbacks#drawbacks)
 * How it Works 
  * [Parsing Scheme](Parsing)
 * Links 
