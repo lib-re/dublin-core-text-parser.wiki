@@ -1,5 +1,3 @@
-#Welcome to the dublin-core-text-parser wiki!#
-
 ###Introduction###
 
 This document and the ‘dublin-core-text-parser’ itself were originally created by Aidan Sawyer 
