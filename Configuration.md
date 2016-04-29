@@ -44,7 +44,7 @@ FILENAME
 ```
 
 
-## Shared ##
+## Shared.csv ##
 
 Quite often (and especially with magazines), items within a given collection, will share
   the same value for given pieces of metadata (e.g. they'll have the same publisher, 
