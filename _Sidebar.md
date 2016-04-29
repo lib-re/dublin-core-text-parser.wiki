@@ -7,7 +7,7 @@
  * [Creating Text Files](Creating-a-Text-File)
  * Shared File
  * [Configuration](Configuration)
- * Running the Script
+ * [Running the Script](Command-Tags)
 * [Benefits and Drawbacks](Benefits-and-Drawbacks)
 * How it Works 
  * [Parsing Scheme](Parsing)
