@@ -1,8 +1,8 @@
 * [General](home)
 * Purpose
-* Background
- * Manual Entry
- * Template Usage
+* [Background](Previous-Methods#manual-entry)
+ * [Manual Entry](Previous-Methods#manual-entry)
+ * [Template Usage](Previous-Methods#using-a-template)
 * [Usage Instructions]()
  * [Creating Text Files](Creating-a-Text-File)
  * Shared File
