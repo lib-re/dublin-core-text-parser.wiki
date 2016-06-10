@@ -47,5 +47,5 @@ Filename_of_given_type.pdf
 | Match | Name | Description | Effect |
 |:-----------|:---------|:-------------------------------|:--------------------|
 | // | Comment/Note | Note by worker about item's accuracy | (optionally) add note to `dc.description` | 
-| -  | Element Mode | Change element type by what is found in inner text | switch which element is being added (contributor to article) |
-| [A-Z\s]+ | All Caps | Refine qualifier by the ALL CAPS text | switch qualifiers within elements (author to illustrator) | 
+| -  | Element Mode | Change element type by what is found in inner text | switch which element is being added (`dc.contributor` to `dc.description.tableofcontents`) |
+| [A-Z\s]+ | All Caps | Refine qualifier by the ALL CAPS text | switch qualifiers within elements (`dc.contributor.author` to `dc.contributor.illustrator`) | 
