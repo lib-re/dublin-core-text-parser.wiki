@@ -26,15 +26,20 @@
       parser will find the `-` character, read it as changing the adding mode,
       and look for the text 'article' to change the mode.
     * Enter the full title name for each title, one title per line.
+ 4. Add Subject/s [c]
+    * Mark the beginning of the subject section with `-SUBJECT-`. 
+    * Similar to adding contributors, optionally add in an inner classification for 
+      subject signifying the encoding (e.g. 'LCSH', 'KEYWORD' or 'TAG', 'UDC', etc.)
+    * Within these inner   
 
 4. Quality check
- 1. Check for any unexpected characters introduced by the the OCR [c,d]
- 2. Check for common typos or naming errors [e]
+ 1. Check for any unexpected characters introduced by the the OCR [d,e]
+ 2. Check for common typos or naming errors [f]
  3. Check header and body against standard.
 
 ------
 [a]
-Well-formed Contributors segment
+Well-formed 'Contributors' segment
 ``` 
 -CONTRIBUTORS-
 NEWS EDITOR
@@ -45,7 +50,7 @@ Christiane Amanpour
 ```
 
 [b]
-Well-formed Articles segment
+Well-formed 'Articles' segment
 ```
 -ARTICLES-
 Article 1 Name
@@ -54,6 +59,20 @@ The Third Article is One Which has a Very Long Title: And a Subtitle to Boot
 ```
 
 [c] 
+Well-formed 'Subjects' segment
+```
+KEYWORDS
+Open Source Software
+foss
+library automation
+LCSH
+Z 678.892 Cf.Z699
+FAST
+Library science--Automation
+997921
+```
+
+[d] 
 Unexpected Characters (OCR Errors)
 ```
 -CONTRIBUTORS-
@@ -61,7 +80,7 @@ P3RF0RME~R
 Marlc Wahtborg
 ```
 
-[d]
+[e]
 Common OCR Errors 
 
 | | |  
@@ -75,7 +94,7 @@ Common OCR Errors
 | ... | ... |
 
 
-[e]
+[f]
 Spelling Mistakes/Typos
 ```
 -CONTRIBUTORS-
