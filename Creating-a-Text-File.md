@@ -19,8 +19,8 @@
       `collaborator` in the text following it.
     * Set the type of contributor by writing out the job title in all caps 
       (e.g. “EXECUTIVE EDITOR”, “ILLUSTRATORS”). Don’t worry about pluralization.
-    * Enter (or copy/paste) the full name (in the form: “firstName middleNames 
-      lastName”) of all the associated 
+    * Enter (or copy/paste) the full name (in the form: “firstName middleName/s 
+      lastName”) of all the associated contributors within that class.
  3. Add Articles [b]
     * Mark the beginning of the articles section by adding `-ARTICLES-`. The 
       parser will find the `-` character, read it as changing the adding mode,
@@ -30,7 +30,8 @@
     * Mark the beginning of the subject section with `-SUBJECT-`. 
     * Similar to adding contributors, optionally add in an inner classification for 
       subject signifying the encoding (e.g. 'LCSH', 'KEYWORD' or 'TAG', 'UDC', etc.)
-    * Within these inner   
+    * Add in the actual subjects according to the specifications of the selected 
+      class. 
 
 4. Quality check
  1. Check for any unexpected characters introduced by the the OCR [d,e]
