@@ -1,3 +1,5 @@
+### Steps ###
+
 1. Create new, empty text file according to any given naming convention (same 
  name as the file you’re intending to uploading with the .txt extension
  highly recommended)
@@ -37,6 +39,16 @@
  1. Check for any unexpected characters introduced by the the OCR [d,e]
  2. Check for common typos or naming errors [f]
  3. Check header and body against standard.
+
+### Tips and Tricks ###
+
+- Edit the documents in a text editor that has spelling suggestions to reduce typos and spelling errors
+- Create new text files from completed old ones:
+  - reduce duplication (sections of the file, names, recurring columns, etc.)
+- Name, Combine, and OCR the finalized .pdf at the same time you're cataloging it
+  - you're already combining the pages, checking the OCR, and flipping through pages anyway
+  - write the filename of the .pdf in the text file first and just copy it over 
+
 
 ------
 [a]
