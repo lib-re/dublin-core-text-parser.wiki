@@ -4,7 +4,8 @@
  * [Manual Entry](Manual-Entry)
  * [Template Usage](Using-a-Template)
  * [Revised Protocol](Revised-Protocol)
-* [Design](Design-Rationale)
+* Design
+ * [Design Rationale](Design-Rationale)
  * [Parsing Scheme](Parsing)
 * Usage Instructions
  * [Creating Text Files](Creating-a-Text-File)
