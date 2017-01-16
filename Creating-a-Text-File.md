@@ -49,6 +49,19 @@
   - you're already combining the pages, checking the OCR, and flipping through pages anyway
   - write the filename of the .pdf in the text file first and just copy it over 
 
+### Notes ###
+
+####Uploading Original Files####
+
+If you'd like to upload the original files alongside cataloguing them,
+ include the filename with its tag and ensure that they are located in
+ the same folder as the digital item you are trying to upload.
+
+####Collection/Grouping Determination####
+
+How you decide to batch the uploads is entirely open to the user. 
+  For our purposes, I plan to use it according to the calendar
+  year (~15-25 issues) but organization by volume would work too.
 
 ------
 [a]
