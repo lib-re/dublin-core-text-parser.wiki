@@ -17,7 +17,7 @@
     * Each separate line will be added as a distinct comment
  2. Add Contributors [a]
     * Mark the beginning of the contributors section by adding `-CONTRIBUTORS-`. 
-      The parser will be looking for the `-` character, and for ‘contribut’ or 
+      The parser will be looking for the `-` character, and for `contribut` or 
       `collaborator` in the text following it.
     * Set the type of contributor by writing out the job title in all caps 
       (e.g. “EXECUTIVE EDITOR”, “ILLUSTRATORS”). Don’t worry about pluralization.
@@ -36,9 +36,9 @@
       class. 
 
 4. Quality check
- 1. Check for any unexpected characters introduced by the the OCR [d,e]
- 2. Check for common typos or naming errors [f]
- 3. Check header and body against standard.
+    * Check for any unexpected characters introduced by the the OCR [d,e]
+    * Check for common typos or naming errors [f]
+    * Check header and body against standard set in config.
 
 ### Tips and Tricks ###
 
@@ -49,15 +49,15 @@
   - you're already combining the pages, checking the OCR, and flipping through pages anyway
   - write the filename of the .pdf in the text file first and just copy it over 
 
-### Notes ###
+### Notes 
 
-####Uploading Original Files####
+#### Uploading Original Files
 
 If you'd like to upload the original files alongside cataloguing them,
  include the filename with its tag and ensure that they are located in
  the same folder as the digital item you are trying to upload.
 
-####Collection/Grouping Determination####
+#### Collection/Grouping Determination 
 
 How you decide to batch the uploads is entirely open to the user. 
   For our purposes, I plan to use it according to the calendar
