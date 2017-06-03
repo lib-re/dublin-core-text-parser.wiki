@@ -115,8 +115,8 @@ Common OCR Errors
 |lc | k |
 | c,e,o | c,e,o |
 | l,1,I | l,1,I |
-| B,R | B, R | 
-| O | 0 | 
+| B,R | B,R | 
+| O,0 | 0,O | 
 | ... | ... |
 
 
