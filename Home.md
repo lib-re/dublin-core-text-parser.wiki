@@ -1,7 +1,9 @@
 ### Introduction
 
 This document and the ‘dublin-core-text-parser’ itself were originally created by Aidan Sawyer 
-(email: aks5238 | github: atla5) in the Spring Semester of 2016. If you have any questions 
+(email: [aks5238](mailto:aks5238@rit.edu) | github: [atla5](//github.com/atla5)) in the Spring Semester of 2016. 
+
+If you have any questions 
 understanding this documentation or using the parser, please don’t hesitate to contact me.
 
 ### Purpose
@@ -31,7 +33,7 @@ The general instructions for running the program are located in the readme withi
 4. [Running the Script](Command-Tags)
 
 As I said before, please let me know if you have difficulty running the program, find any
-  errors, or have any ideas for suggestions. 
+  errors, or have any ideas or suggestions. 
 
 #### Benefits and Drawbacks
 
