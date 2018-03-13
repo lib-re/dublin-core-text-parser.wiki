@@ -55,20 +55,20 @@ matching rule or determining the metadata qualifier or element should only requi
 one or two functions of <10 lines each. This underscores the user control, and opens the 
 program up to a higher number of users.
 
-####Extensible/Portable####
+#### Extensible/Portable ####
 The largest benefit of using this program is that it allows (or will allow) multiple forms of 
 output from a single, customizable, plain text format that is platform and computing language 
 dependent. This allows the input to be created on most any machine with any set up, sent quite 
 simply in the body of an HTTP request, and supports outputs that can be used by any number of 
 alternative tools.
 
-####Reusable and Approachable####
+#### Reusable and Approachable ####
 Keeping these text files has multiple benefits even beyond rerunning the application 
 with different selected outputs for use in new applications. The text files themselves exist 
 as a highly readable way to maintain the metadata of a given item co-located with the item 
 itself.
 
-####Database Protection####
+#### Database Protection ####
 That the main function of the program is to create an item that will be used later for 
 a batch import and no direct interaction with the database is required, the user is not 
 required to be logged into the digital archive instance, or even to have any access at all, 
@@ -78,31 +78,32 @@ inputs that are easier to trace back in time and/or rollback.
 
 ## Drawbacks ##
 
-####Increased Start-up Overhead####
+#### Increased Start-up Overhead ####
 
 Determining the header format and the level of specificity you’ll use in parsing and sorting 
 contributors or other pieces will take some time and have significant impact on the process. 
 This determined schema must then be kept in mind during the duration of the text file creation.
 
-####Increased Training Demand####
+#### Increased Training Demand ####
 
 Though the process between the schema creation and the program execution is very 
 simple, the others can require some prerequisite programming and/or dublin-core knowledge. 
 Granted, these parts could very well be conducted by trained faculty and only the middle 
 pieces assigned to student workers. 
 
-####Introduce More Error Checking####
+#### Introduce More Error Checking ####
+
 One of the benefits of the program is that it allows for leveraging the OCR scans for
  data entry. These scans are rarely perfect, and do tend to require some formatting or text 
 recognition errors (such as rn -> m, cl -> d, i -> 1, l -> I, etc). Since the names are also 
 not yet cross referenced, suggested, or predicted, there is a greater chance of making typos 
 as well.
 
-####Formatting the Text ####
+#### Formatting the Text ####
 It can get tedious and complicated to constantly be formatting OCRed text into a file 
 or even just recreating them constantly from scratch. This is hard to avoid and difficult to 
 fix.
 
-####Difficult to Track Progress####
+#### Difficult to Track Progress ####
 Other than looking at file creation, there is no automated online way to track the 
 progress of a worker through a collection.
