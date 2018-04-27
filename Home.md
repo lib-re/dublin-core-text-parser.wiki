@@ -16,7 +16,7 @@ The purpose of this program, elaborated upon in the [Purpose](Purpose) section o
 ### Background
 This program was created as part of my work digitizing a collection of school magazines at my
   local university. The work I put into creating the program, encouraged by my employer, is 
-  an improvement to the existing protocols I elaborate upon in the [Background](Previous-Methods)
+  an improvement to the existing protocols I elaborate upon in the [Background](Background)
   section of this wiki.
 
 ### Usage Instructions
