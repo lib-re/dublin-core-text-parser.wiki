@@ -6,7 +6,7 @@ specified and statically determined by line number. Those in the body are more
 programmatically determined as they are parsed, according to the starting character
 and capitalization of each line.
 
-##Header##
+## Header ##
 
 The header is flexibly controlled by the contents of the 'config.txt' file and 
 determines what each line of each text file gets set to.
@@ -41,7 +41,7 @@ Filename_of_given_type.pdf
 ...
 ```
 
-##Body##
+## Body ##
 
 #### Parsing Triggers Key ####
 | Match | Name | Description | Effect |
